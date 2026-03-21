@@ -370,40 +370,49 @@ function StickerPicker({
     color: string;
   }) => void;
 }) {
-  const [showingCharList, setShowingCharList] = useState(true);
+  const [showingCharStickerList, setShowingCharList] = useState(false);
   const [selectedChar, setSelectedChar] = useState("");
 
   useEffect(() => {
     if (visible) {
-      setShowingCharList(true);
+      setShowingCharList(false);
       setSelectedChar("");
+    } else {
+      setShowingCharList(false);
     }
   }, [visible]);
 
   return (
-    <Modal
-      visible={visible}
-      onClose={() => setVisible(false)}
-      title="Select character"
-    >
-      <>
-        {/* list of characters */}
-        <StickerList visible={showingCharList}>
+    <>
+      {/* list of characters */}
+      <Modal
+        visible={visible && !showingCharStickerList}
+        onClose={() => setVisible(false)}
+        title="Select character"
+      >
+        <StickerList>
           <>
             {Object.entries(data).map(([id, { name, preview }]) => (
               <StickerListTile
                 img={`${RESOURCE_BASE_URL}/${id}/${preview}.png`}
                 label={name}
                 onClick={() => {
-                  setShowingCharList(false);
+                  setShowingCharList(true);
                   setSelectedChar(id);
                 }}
               />
             ))}
           </>
         </StickerList>
-        {/* list of stickers for a character */}
-        <StickerList visible={!showingCharList}>
+      </Modal>
+
+      {/* list of stickers for a character */}
+      <Modal
+        visible={showingCharStickerList}
+        onClose={() => setShowingCharList(false)}
+        title="Select sticker"
+      >
+        <StickerList>
           <>
             {selectedChar &&
               Array.from({ length: data[selectedChar].count }).map((_, i) => (
@@ -423,25 +432,16 @@ function StickerPicker({
               ))}
           </>
         </StickerList>
-      </>
-    </Modal>
+      </Modal>
+    </>
   );
 }
-function StickerList({
-  children,
-  visible,
-}: {
-  children: JSX.Element;
-  visible: boolean;
-}) {
+function StickerList({ children }: { children: JSX.Element }) {
   return (
     <div
       class={
         "grid grid-cols-3 gap-1 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6"
       }
-      style={{
-        display: visible ? "" : "none",
-      }}
     >
       {children}
     </div>
