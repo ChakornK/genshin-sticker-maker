@@ -6,7 +6,7 @@ aether:
 aino:
   name: Aino
   preview: 3
-  count: 4
+  count: 5
   color: blue
 albedo:
   name: Albedo
@@ -56,7 +56,7 @@ barbara:
 beidou:
   name: Beidou
   preview: 1
-  count: 2
+  count: 3
   color: purple
 bennett:
   name: Bennett
@@ -81,7 +81,7 @@ chasca:
 chevreuse:
   name: Chevreuse
   preview: 1
-  count: 5
+  count: 6
   color: red
 chiori:
   name: Chiori
@@ -146,7 +146,7 @@ diona:
 dori:
   name: Dori
   preview: 1
-  count: 5
+  count: 6
   color: purple
 durin:
   name: Durin
@@ -241,12 +241,12 @@ ineffa:
 itto:
   name: Itto
   preview: 1
-  count: 10
+  count: 11
   color: yellow
 jahoda:
   name: Jahoda
   preview: 1
-  count: 7
+  count: 8
   color: red
 jean:
   name: Jean
@@ -318,6 +318,11 @@ layla:
   preview: 5
   count: 5
   color: sky
+linnea:
+  name: Linnea
+  preview: 1
+  count: 4
+  color: pink
 lisa:
   name: Lisa
   preview: 2
@@ -371,7 +376,7 @@ mona:
 mualani:
   name: Mualani
   preview: 2
-  count: 6
+  count: 7
   color: blue
 nahida:
   name: Nahida
@@ -381,12 +386,12 @@ nahida:
 navia:
   name: Navia
   preview: 3
-  count: 9
+  count: 10
   color: yellow
 nefer:
   name: Nefer
   preview: 5
-  count: 5
+  count: 6
   color: green
 neuvillette:
   name: Neuvillette
@@ -566,7 +571,7 @@ yaoyao:
 yelan:
   name: Yelan
   preview: 4
-  count: 7
+  count: 8
   color: blue
 yoimiya:
   name: Yoimiya
@@ -596,5 +601,5 @@ hilichurl:
 others:
   name: Others
   preview: 28
-  count: 55
+  count: 57
   color: neutral
