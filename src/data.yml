@@ -16,7 +16,7 @@ albedo:
 alhaitham:
   name: Alhaitham
   preview: 3
-  count: 4
+  count: 5
   color: green
 alice:
   name: Alice
@@ -171,7 +171,7 @@ eula:
 faruzan:
   name: Faruzan
   preview: 3
-  count: 6
+  count: 7
   color: teal
 fischl:
   name: Fischl
@@ -266,7 +266,7 @@ kaeya:
 kaveh:
   name: Kaveh
   preview: 2
-  count: 9
+  count: 10
   color: green
 kazuha:
   name: Kazuha
@@ -331,7 +331,7 @@ lisa:
 lohen:
   name: Lohen
   preview: 1
-  count: 2
+  count: 6
   color: sky
 lumine:
   name: Lumine
@@ -381,7 +381,7 @@ mualani:
 nahida:
   name: Nahida
   preview: 5
-  count: 9
+  count: 10
   color: green
 navia:
   name: Navia
@@ -401,7 +401,7 @@ neuvillette:
 nicole:
   name: Nicole
   preview: 1
-  count: 2
+  count: 7
   color: purple
 nilou:
   name: Nilou
@@ -428,6 +428,11 @@ paimon:
   preview: 20
   count: 36
   color: neutral
+prune:
+  name: Prune
+  preview: 3
+  count: 4
+  color: purple
 qiqi:
   name: Qiqi
   preview: 2
