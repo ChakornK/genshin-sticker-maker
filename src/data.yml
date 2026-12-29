@@ -71,7 +71,7 @@ candace:
 charlotte:
   name: Charlotte
   preview: 2
-  count: 6
+  count: 8
   color: sky
 chasca:
   name: Chasca
@@ -101,7 +101,7 @@ chongyun:
 citlali:
   name: Citlali
   preview: 3
-  count: 9
+  count: 11
   color: sky
 collei:
   name: Collei
@@ -110,13 +110,13 @@ collei:
   color: green
 columbina:
   name: Columbina
-  preview: 1
-  count: 7
+  preview: 9
+  count: 9
   color: sky
 cyno:
   name: Cyno
   preview: 1
-  count: 11
+  count: 12
   color: purple
 dahlia:
   name: Dahlia
@@ -191,7 +191,7 @@ freminet:
 furina:
   name: Furina
   preview: 3
-  count: 6
+  count: 7
   color: blue
 gaming:
   name: Gaming
@@ -426,7 +426,7 @@ ororon:
 paimon:
   name: Paimon
   preview: 20
-  count: 36
+  count: 37
   color: neutral
 prune:
   name: Prune
@@ -436,7 +436,7 @@ prune:
 qiqi:
   name: Qiqi
   preview: 2
-  count: 4
+  count: 5
   color: sky
 raiden:
   name: Raiden
@@ -456,7 +456,7 @@ rosaria:
 sandrone:
   name: Sandrone
   preview: 1
-  count: 3
+  count: 7
   color: yellow
 sara:
   name: Kujou Sara
@@ -531,7 +531,7 @@ wanderer:
 wriothesley:
   name: Wriothesley
   preview: 1
-  count: 5
+  count: 6
   color: sky
 xiangling:
   name: Xiangling
@@ -606,5 +606,5 @@ hilichurl:
 others:
   name: Others
   preview: 28
-  count: 57
+  count: 58
   color: neutral
